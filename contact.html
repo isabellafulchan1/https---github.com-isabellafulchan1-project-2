@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Contact | The Student Kitchen</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script defer src="js/bootstrap.bundle.min.js"></script>
+    <script defer src="js/data.js"></script>
+    <script defer src="js/main.js"></script>
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+
+        <nav class="navbar container" aria-label="Main navigation">
+
+            <a class="navbar-brand" href="index.html">The Student Kitchen<span class="brand-dot">.</span></a>
+
+            <div class="desktop-links">
+
+                <a class="nav-link" href="index.html">
+                    Recipes
+                </a>
+
+                <a class="nav-link" href="detail.html">
+                    Recipe details
+                </a>
+
+                <a class="nav-link active" href="contact.html" aria-current="page">
+                    Contact
+                </a>
+
+            </div>
+
+            <div class="nav-actions">
+
+                <button type="button"
+                    id="theme-toggle"
+                    class="btn-outline theme-primary"
+                    aria-pressed="false">
+                    Dark mode
+                </button>
+
+                <span class="saved-label" role="status">
+                    Saved: <span id="saved-count" class="badge theme-primary">0</span>
+                </span>
+
+                <button class="btn-outline theme-primary mobile-menu"
+                    type="button"
+                    data-bs-toggle="drawer"
+                    data-bs-target="#nav-drawer"
+                    aria-controls="nav-drawer">
+                    Menu
+                </button>
+
+            </div>
+
+        </nav>
+
+        <dialog class="drawer drawer-end"
+            id="nav-drawer"
+            aria-labelledby="drawer-title">
+
+            <div class="drawer-header">
+
+                <h2 id="drawer-title">Menu</h2>
+
+                <button class="btn-close"
+                    type="button"
+                    data-bs-dismiss="drawer"
+                    aria-label="Close menu">
+                    ×
+                </button>
+
+            </div>
+
+            <div class="drawer-body">
+
+                <a class="nav-link" href="index.html">
+                    Recipes
+                </a>
+
+                <a class="nav-link" href="detail.html">
+                    Recipe details
+                </a>
+
+                <a class="nav-link active" href="contact.html" aria-current="page">
+                    Contact
+                </a>
+
+            </div>
+
+        </dialog>
+
+    </header>
+
+    <main class="container main-area" id="main">
+
+        <section class="page-intro">
+
+            <p class="eyebrow">LET'S TALK FOOD</p>
+
+            <h1>Contact us</h1>
+
+            <p class="lead">
+                Have a recipe suggestion or a question? Fill out the form below.
+            </p>
+
+        </section>
+
+        <div class="row g-3">
+
+            <section class="col-12 md:col-8">
+
+                <form id="contact-form" class="form-panel">
+
+                    <div class="row g-3">
+
+                        <div class="col-12 md:col-6">
+
+                            <label for="first-name" class="form-label">
+                                First name
+                            </label>
+
+                            <input id="first-name"
+                                name="first-name"
+                                class="form-control"
+                                autocomplete="given-name"
+                                required>
+
+                        </div>
+
+                        <div class="col-12 md:col-6">
+
+                            <label for="last-name" class="form-label">
+                                Last name
+                            </label>
+
+                            <input id="last-name"
+                                name="last-name"
+                                class="form-control"
+                                autocomplete="family-name"
+                                required>
+
+                        </div>
+
+                        <div class="col-12">
+
+                            <label for="email" class="form-label">
+                                Email
+                            </label>
+
+                            <input id="email"
+                                name="email"
+                                type="email"
+                                class="form-control"
+                                autocomplete="email"
+                                required>
+
+                        </div>
+
+                        <div class="col-12">
+
+                            <label for="topic" class="form-label">
+                                Topic
+                            </label>
+
+                            <select id="topic"
+                                name="topic"
+                                class="form-select"
+                                required>
+
+                                <option value="">Choose a topic</option>
+                                <option>Recipe suggestion</option>
+                                <option>Ingredient question</option>
+                                <option>Website feedback</option>
+                                <option>Other</option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="col-12">
+
+                            <label for="message" class="form-label">
+                                Message
+                            </label>
+
+                            <textarea id="message"
+                                name="message"
+                                class="form-control"
+                                rows="5"
+                                maxlength="300"
+                                aria-describedby="message-count"
+                                required></textarea>
+
+                            <p id="message-count"
+                                class="counter"
+                                aria-live="polite">
+                                0 / 300 characters
+                            </p>
+
+                        </div>
+
+                        <div class="col-12">
+
+                            <label class="consent">
+
+                                <input type="checkbox"
+                                    class="check"
+                                    id="consent"
+                                    required>
+
+                                I agree to submit this information in this demo form.
+
+                            </label>
+
+                        </div>
+
+                        <div class="col-12">
+
+                            <button class="btn-solid theme-primary" type="submit">
+                                Send
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </form>
+
+            </section>
+
+            <aside class="col-12 md:col-4">
+
+                <div class="side-panel">
+
+                    <h2>About this site</h2>
+
+                    <p>
+                        This is a student recipe catalogue. The form is a browser-only demonstration and does not send email or store personal information.
+                    </p>
+
+                    <p>
+                        For cooking ideas, visit the recipe collection.
+                    </p>
+
+                    <a href="index.html">Explore recipes</a>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+        <dialog class="dialog"
+            id="confirmation"
+            aria-labelledby="confirmation-title">
+
+            <div class="dialog-header">
+
+                <h2 id="confirmation-title">Form complete</h2>
+
+            </div>
+
+            <div class="dialog-body">
+
+                <p>
+                    Your form passed validation. No message was sent because this site has no backend.
+                </p>
+
+            </div>
+
+            <div class="dialog-footer">
+
+                <button class="btn-solid theme-primary"
+                    type="button"
+                    data-bs-dismiss="dialog">
+                    Close
+                </button>
+
+            </div>
+
+        </dialog>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <div class="container footer-flex">
+
+            <span>The Student Kitchen</span>
+
+            <span>Simple meals for busy students.</span>
+
+            <a href="contact.html">Get in touch</a>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
