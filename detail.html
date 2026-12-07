@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Recipe details | The Student Kitchen</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script defer src="js/bootstrap.bundle.min.js"></script>
+    <script defer src="js/data.js"></script>
+    <script defer src="js/main.js"></script>
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+
+        <nav class="navbar container" aria-label="Main navigation">
+
+            <a class="navbar-brand" href="index.html">The Student Kitchen<span class="brand-dot">.</span></a>
+
+            <div class="desktop-links">
+
+                <a class="nav-link" href="index.html">
+                    Recipes
+                </a>
+
+                <a class="nav-link active" href="detail.html" aria-current="page">
+                    Recipe details
+                </a>
+
+                <a class="nav-link" href="contact.html">
+                    Contact
+                </a>
+
+            </div>
+
+            <div class="nav-actions">
+
+                <button type="button"
+                    id="theme-toggle"
+                    class="btn-outline theme-primary"
+                    aria-pressed="false">
+                    Dark mode
+                </button>
+
+                <span class="saved-label" role="status">
+                    Saved: <span id="saved-count" class="badge theme-primary">0</span>
+                </span>
+
+                <button class="btn-outline theme-primary mobile-menu"
+                    type="button"
+                    data-bs-toggle="drawer"
+                    data-bs-target="#nav-drawer"
+                    aria-controls="nav-drawer">
+                    Menu
+                </button>
+
+            </div>
+
+        </nav>
+
+        <dialog class="drawer drawer-end"
+            id="nav-drawer"
+            aria-labelledby="drawer-title">
+
+            <div class="drawer-header">
+
+                <h2 id="drawer-title">Menu</h2>
+
+                <button class="btn-close"
+                    type="button"
+                    data-bs-dismiss="drawer"
+                    aria-label="Close menu">
+                    ×
+                </button>
+
+            </div>
+
+            <div class="drawer-body">
+
+                <a class="nav-link" href="index.html">
+                    Recipes
+                </a>
+
+                <a class="nav-link active" href="detail.html" aria-current="page">
+                    Recipe details
+                </a>
+
+                <a class="nav-link" href="contact.html">
+                    Contact
+                </a>
+
+            </div>
+
+        </dialog>
+
+    </header>
+
+    <main class="container main-area" id="main">
+
+        <p>
+            <a href="index.html">&larr; All recipes</a>
+        </p>
+
+        <div id="recipe-detail" aria-live="polite">
+
+            <h1>Recipe details</h1>
+
+            <p>Loading recipe...</p>
+
+        </div>
+
+        <noscript>
+
+            <p>Enable JavaScript to view this recipe.</p>
+
+        </noscript>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <div class="container footer-flex">
+
+            <span>The Student Kitchen</span>
+
+            <span>Simple meals for busy students.</span>
+
+            <a href="contact.html">Get in touch</a>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
